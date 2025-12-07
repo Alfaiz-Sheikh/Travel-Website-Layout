@@ -1,0 +1,222 @@
+*
+{
+	margin: 0px;
+	padding: 0px;
+}
+
+header
+{
+	background-image: url('../images/img.jpg');
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	color: #fff;
+}
+
+nav
+{
+	border-bottom: 1px solid #fff;
+	/* position: sticky;
+	top: 0;
+	z-index: 2; */
+	display: flex;
+	padding-top: 10px;
+}
+
+.logo
+{
+	width: 20%;
+}
+
+.menu
+{
+	width: 70%;
+}
+.search 
+{
+	width: 10%;
+	text-align: right;
+	line-height: 50px;
+}
+.search a 
+{
+	text-decoration: none;
+	color: #fff;
+}
+
+.menu ul 
+{
+	list-style: none;
+	text-align: center;
+}
+
+.menu ul li 
+{
+	display: inline-block;
+	margin: 0px 20px;
+}
+
+.menu ul li a 
+{
+	text-decoration: none;
+	color: #fff;
+}
+
+#banner1
+{
+	margin: 20px 0px;
+	padding-bottom: 20px;
+	border-bottom: 1px solid #fff;
+}
+
+.banner_content
+{
+	margin: 150px 0px;
+}
+
+.banner_content h1
+{
+	color: #6bcecf;
+}
+
+.banner1-cards a 
+{
+	text-decoration: none;
+	color: #6bcecf;
+}
+
+.banner1-cards .col-md-4
+{
+	display: flex;
+}
+
+.material-symbols-outlined
+{
+	width: 30%;
+}
+
+li i 
+{
+	margin-left: 100px;
+}
+
+/* Header Section Ended */
+
+/* Section 1 Started */
+
+#section1
+{
+	width: 100%;
+	padding: 100px;
+	background-color: #000;
+	text-align: center;
+}
+
+#section1 h3 
+{
+	color: #6bcecf;
+}
+
+#section1 p 
+{
+	color: #fff;
+} 
+
+#tour-card-1
+{
+	margin: 10px 0;
+	background-image: url('../images/img3.png');
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	background-color: rgba(0, 0, 0, 0.5);
+	background-blend-mode: overlay;
+	color: #fff;
+	border-radius: 10px;
+	padding-bottom: 10px;
+}
+
+#tour-card-1 h4
+{
+	padding-top: 350px;
+}
+
+#tour-card-2
+{
+	margin: 10px 0;
+	background-image: url('../images/img2.png');
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	background-color: rgba(0, 0, 0, 0.5);
+	background-blend-mode: overlay;
+	color: #fff;
+	border-radius: 10px;
+	padding-bottom: 10px;
+}
+
+#tour-card-2 h4
+{
+	padding-top: 350px;
+}
+
+#tour-card-3
+{
+	margin: 10px 0;
+	background-image: url('../images/img4.png');
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	background-color: rgba(0, 0, 0, 0.5);
+	background-blend-mode: overlay;
+	color: #fff;
+	border-radius: 10px;
+	padding-bottom: 10px;
+}
+
+#tour-card-3 h4
+{
+	padding-top: 350px;
+}
+
+#tour-card-4
+{
+	margin: 10px 0;
+	background-image: url('../images/img5.jpg');
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	background-color: rgba(0, 0, 0, 0.5);
+	background-blend-mode: overlay;
+	color: #fff;
+	border-radius: 10px;
+	padding-bottom: 10px;
+}
+
+#tour-card-4 h4
+{
+	padding-top: 350px;
+}
+
+.tour-cards
+{
+	margin-top: 50px;
+}
+
+/* Section 1 Ended */
+
+/* Section 2 Started */
+
+#section2
+{
+	width: 100%;
+	background-image: url('../images/img6.png');
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	background-blend-mode: overlay;
+	color: #fff;
+	padding: 100px 0px;
+}
+
+.banner2 h1
+{
+	color: #6bcecf;
+}
+
+/* Section 2 Ended */
